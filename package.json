@@ -1,0 +1,14 @@
+{
+  "name": "discord-youtube-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord yang otomatis posting video YouTube terbaru",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "googleapis": "^140.0.0"
+  }
+}
